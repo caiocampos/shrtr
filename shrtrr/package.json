@@ -33,7 +33,7 @@
 		"prettier": "^3.10",
 		"typescript": "^6.0",
 		"typescript-eslint": "^8.74",
-		"sass": "^1.108",
+		"sass": "^2.1",
 		"sass-loader": "^17.1",
 		"vite": "^8.4"
 	}
