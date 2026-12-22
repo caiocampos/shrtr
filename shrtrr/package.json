@@ -32,7 +32,7 @@
 		"globals": "^17.15",
 		"prettier": "^3.10",
 		"typescript": "^6.0",
-		"typescript-eslint": "^8.74",
+		"typescript-eslint": "^8.76",
 		"sass": "^2.1",
 		"sass-loader": "^17.1",
 		"vite": "^8.4"
