@@ -1,0 +1,1 @@
+import{t as e}from"./react-B1t9mu71.js";var t={Wrapper:`_Wrapper_1eg4z_1`},n=e(),r=({className:e,children:r})=>n.jsx(`div`,{className:t.Wrapper,children:n.jsx(`span`,{className:e,children:r})});export{r as t};
