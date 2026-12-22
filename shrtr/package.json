@@ -33,7 +33,7 @@
     "class-validator": "^0.15.1",
     "mongoose": "^9.13.2",
     "reflect-metadata": "^0.2.2",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "rxjs": "^7.8.2"
   },
   "devDependencies": {
